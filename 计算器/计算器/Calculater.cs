@@ -49,7 +49,9 @@ namespace 计算器.计算器
             
             while (true)
             {
+                show.Update();
                 consoleInput.Update();
+                
             }
 
         }

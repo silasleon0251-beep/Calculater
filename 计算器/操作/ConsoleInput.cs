@@ -26,15 +26,15 @@ namespace 计算器.操作
             check = new Check[11,9]
                 {
                     {null, null, null, null, null, null,null, null, null,},
-                    {null, new Check('#', E_CheckType.Symbol, startW + 2, startH + 1), null, new Check('#', E_CheckType.Symbol, startW + 6, startH + 1), null, new Check('C', E_CheckType.Operator, startW + 10, startH + 1),null, new Check('E', E_CheckType.Operator, startW + 14, startH + 1),null },
+                    {null, new Check('#', E_CheckType.Symbol, startW + 2, startH + 1), null, new Check('#', E_CheckType.Symbol, startW + 6, startH + 1), null, new SymbolCheck(E_SymbolType.Empty,'C', E_CheckType.Operator, startW + 10, startH + 1),null, new SymbolCheck(E_SymbolType.Delete,'E', E_CheckType.Operator, startW + 14, startH + 1),null },
                     {null, null, null, null, null, null,null, null, null,},
-                    {null, new Check('1', E_CheckType.Num, startW + 2, startH + 3), null, new Check('2', E_CheckType.Num, startW + 6, startH + 3), null, new Check('3', E_CheckType.Num, startW + 10, startH + 3),null, new Check('+', E_CheckType.Operator, startW + 14, startH + 3),null },
+                    {null, new NumCheck('1', E_CheckType.Num, startW + 2, startH + 3), null, new NumCheck('2', E_CheckType.Num, startW + 6, startH + 3), null, new NumCheck('3', E_CheckType.Num, startW + 10, startH + 3),null, new OperatorCheck('+', E_CheckType.Operator, startW + 14, startH + 3),null },
                     {null, null, null, null, null, null,null, null, null,},
-                    {null, new Check('4', E_CheckType.Num, startW + 2, startH + 5), null, new Check('5', E_CheckType.Num, startW + 6, startH + 5), null, new Check('6', E_CheckType.Num, startW + 10, startH + 5),null, new Check('-', E_CheckType.Operator, startW + 14, startH + 5),null },
+                    {null, new NumCheck('4', E_CheckType.Num, startW + 2, startH + 5), null, new NumCheck('5', E_CheckType.Num, startW + 6, startH + 5), null, new NumCheck('6', E_CheckType.Num, startW + 10, startH + 5),null, new OperatorCheck('-', E_CheckType.Operator, startW + 14, startH + 5),null },
                     {null, null, null, null, null, null,null, null, null,},
-                    {null, new Check('7', E_CheckType.Num, startW + 2, startH + 7), null, new Check('8', E_CheckType.Num, startW + 6, startH + 7), null, new Check('9', E_CheckType.Num, startW + 10, startH + 7),null, new Check('*', E_CheckType.Operator, startW + 14, startH + 7),null },
+                    {null, new NumCheck('7', E_CheckType.Num, startW + 2, startH + 7), null, new NumCheck('8', E_CheckType.Num, startW + 6, startH + 7), null, new NumCheck('9', E_CheckType.Num, startW + 10, startH + 7),null, new OperatorCheck('*', E_CheckType.Operator, startW + 14, startH + 7),null },
                     {null, null, null, null, null, null,null, null, null,},
-                    {null, new Check('.', E_CheckType.Num, startW + 2, startH + 9), null, new Check('0', E_CheckType.Num, startW + 6, startH + 9), null, new Check('=', E_CheckType.Operator, startW + 10, startH + 9),null, new Check('/', E_CheckType.Operator, startW + 14, startH + 9),null },
+                    {null, new NumCheck('.', E_CheckType.Num, startW + 2, startH + 9), null, new NumCheck('0', E_CheckType.Num, startW + 6, startH + 9), null, new SymbolCheck(E_SymbolType.Equal,'=', E_CheckType.Operator, startW + 10, startH + 9),null, new OperatorCheck('/', E_CheckType.Operator, startW + 14, startH + 9),null },
                     {null, null, null, null, null, null,null, null, null,},
                 };
 
